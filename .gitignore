@@ -11,9 +11,9 @@
 /public/assets/
 /config/master.key
 /config/credentials/*.key
-.env
-.env.*
 !.env.example
 
 /results/*
 !/results/.keep
+config.bat
+node_modules
